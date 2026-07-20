@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Projects — Llorenç Capó Torres</title>
+<meta name="description" content="Personal projects by Llorenç Capó Torres, with links to GitHub repositories.">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="projects">
+
+<header class="site-header"><nav id="site-nav"></nav></header>
+
+<main class="container">
+  <section class="page-section fade-in">
+    <h2>Personal Projects</h2>
+    <p class="section-sub">Independent projects exploring deep learning, reinforcement learning, and generative AI from first principles.</p>
+
+    <div class="card">
+      <h3>Master's Thesis: Multivariate Time Series Forecasting Comparison</h3>
+      <ul>
+        <li>Compared multiple time series forecasting techniques across diverse datasets (gold price, household electricity consumption, and retail sales), including Naive, ARIMA, SARIMAX, LightGBM, LSTM, TCN, N-BEATS, Prophet, PatchTST, GCN, GAT, FEAT, and GPT4TS (subject to change).</li>
+        <li>Combined widely used models (e.g., SARIMAX, LightGBM) with recent state-of-the-art methods from research papers, tested on datasets with different characteristics such as noisy signals (gold prices) and highly seasonal patterns (electricity consumption).</li>
+        <li>Focused on programming, state-of-the-art deep learning (CNN, GNN, RNN, Transformers, and foundational models), while evaluating key trade-offs: predictive performance (metrics), model interpretability, implementation complexity, and computational efficiency.</li>
+      </ul>
+      <a class="repo-link" href="https://github.com/llorenscapotorres/Time-Series-Comparision-Models" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+    </div>
+
+    <div class="card">
+      <h3>TensorFlow</h3>
+      <div class="meta">May 2025</div>
+      <ul>
+        <li>Built a Feed-Forward Neural Network from scratch with TensorFlow to predict insurance charges on a public dataset.</li>
+        <li>Developed a Convolutional Neural Network from scratch to classify food images (sushi, steak, pizza), applying multiple data augmentation techniques to improve prediction accuracy.</li>
+        <li>Applied Transfer Learning and Fine-Tuning on three well-known pretrained models (ResNet50, EfficientNetB0, MobileNetV2) on ImageNet for image classification tasks.</li>
+        <li>Implemented both a basic FNN architecture and a state-of-the-art N-BEATS model from scratch in TensorFlow to forecast Bitcoin price.</li>
+      </ul>
+      <a class="repo-link" href="https://github.com/llorenscapotorres/TensorFlow" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+    </div>
+
+    <div class="card">
+      <h3>Reinforcement Learning</h3>
+      <div class="meta">May 2025</div>
+      <ul>
+        <li>Implemented from scratch several Reinforcement Learning algorithms in Python using only NumPy, including Bandit Algorithms, Dynamic Programming, Monte Carlo Simulations, SARSA, Q-Learning, and Double Q-Learning.</li>
+        <li>Integrated these algorithms into multiple learning environments for agents, such as K-Bandit, Static Gridworld, Windy Gridworld, Icy Gridworld, Racetrack, Jack's Car Rental, Blackjack, and Hill Climbing.</li>
+      </ul>
+      <a class="repo-link" href="https://github.com/llorenscapotorres/Reinforcement-Learning" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+    </div>
+
+    <div class="card">
+      <h3>Anomaly Detection: MVTec &amp; Time Series</h3>
+      <div class="meta">2025</div>
+      <ul>
+        <li>Applied autoencoder-based anomaly detection on the MVTec Carpet dataset (industrial benchmark), using both a simple autoencoder with L2 loss and a ResNet feature-extractor autoencoder to detect fabric defects at pixel level.</li>
+        <li>Implemented time series anomaly detection techniques for identifying abnormal patterns in sequential data, complementing the image-based approach with a temporal perspective.</li>
+      </ul>
+      <a class="repo-link" href="https://github.com/llorenscapotorres/Anomaly_Detection" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+    </div>
+
+    <div class="card">
+      <h3>Data Generation: Diffusion Models</h3>
+      <div class="meta">2025</div>
+      <ul>
+        <li>Explored denoising diffusion probabilistic models (DDPMs) from first principles, implementing the forward diffusion process and reverse denoising on MNIST, followed by high-resolution generation on CelebA faces.</li>
+        <li>Built progressively more advanced variants: latent diffusion, text-conditioned generation, and ControlNet for controlled image synthesis with spatial conditioning inputs.</li>
+      </ul>
+      <a class="repo-link" href="https://github.com/llorenscapotorres/Data_Generation" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+    </div>
+
+    <div class="card">
+      <h3>Machine Learning Basics with Python</h3>
+      <div class="meta">Sep 2022 &ndash; Jan 2023</div>
+      <ul>
+        <li>Trained multiple supervised regression models (Linear Regression, LASSO, Ridge, SVM for regression, Decision Trees) on structured datasets (Iris, Boston Housing) using pandas and scikit-learn.</li>
+        <li>Applied supervised classification techniques such as K-Nearest Neighbors, Logistic Regression, SVM, Decision Trees, Random Forests, and XGBoost on the same datasets.</li>
+        <li>Implemented unsupervised learning methods, including Principal Component Analysis (PCA), LDA, K-Means, DBSCAN, and Hierarchical Clustering.</li>
+        <li>Performed comprehensive data preprocessing and cleaning, including SMOTE for imbalanced datasets, MICE for missing value imputation, one-hot encoding for categorical variables, scaling and normalization (MinMax, StandardScaler), train-test splitting, and cross-validation strategies.</li>
+      </ul>
+      <a class="repo-link" href="https://github.com/llorenscapotorres/MachineLearning-with-Python" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer container" id="site-footer"></footer>
+
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
