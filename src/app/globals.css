@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/*
+ * Site is intentionally light-only — no dark-mode variant.
+ * (Carried over from the previous static site; this is a deliberate
+ * design decision, not an oversight — do not add `dark:` utilities
+ * or a `prefers-color-scheme: dark` block here.)
+ */
+
+:root {
+  --color-bg: #ffffff;
+  --color-bg-elevated: #f5faf8;
+  --color-border: #dce7e1;
+  --color-text: #14201b;
+  --color-text-muted: #56685f;
+  --color-accent: #1c8a5c;
+  --color-accent-hover: #157048;
+  --color-accent-soft: rgba(28, 138, 92, 0.1);
+  --color-accent-blue: #2f6fed;
+  --color-accent-blue-soft: rgba(47, 111, 237, 0.1);
+}
+
+@theme inline {
+  --color-bg: var(--color-bg);
+  --color-bg-elevated: var(--color-bg-elevated);
+  --color-border: var(--color-border);
+  --color-text: var(--color-text);
+  --color-text-muted: var(--color-text-muted);
+  --color-accent: var(--color-accent);
+  --color-accent-hover: var(--color-accent-hover);
+  --color-accent-soft: var(--color-accent-soft);
+  --color-accent-blue: var(--color-accent-blue);
+  --color-accent-blue-soft: var(--color-accent-blue-soft);
+
+  --shadow-card: 0 8px 24px rgba(20, 32, 27, 0.08);
+  --shadow-card-hover: 0 16px 36px rgba(20, 32, 27, 0.13);
+
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-space-grotesk);
+  --font-mono: var(--font-jetbrains-mono);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+::selection {
+  background: var(--color-accent-soft);
+  color: var(--color-text);
+}
