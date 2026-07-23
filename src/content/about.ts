@@ -41,7 +41,7 @@ export const motivation = {
     middle: " and ",
     projectsLabel: "Projects",
     after:
-      "), and I bring a level of motivation to relocate that I think is genuinely rare — this is a decision I've already made for myself, and a job in Switzerland is the piece I'm actively looking to put in place.",
+      "), and I bring a level of motivation to relocate that I think is genuinely rare — this is a decision I've already made for myself, and Switzerland is where I intend to build my future.",
   },
   signoff: "— Llorenç",
 };
