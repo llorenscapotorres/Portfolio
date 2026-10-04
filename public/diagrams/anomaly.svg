@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" font-family="Inter, system-ui, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#56685f"/></marker></defs>
+<rect width="800" height="450" fill="#f5faf8"/>
+<rect x="1" y="1" width="798" height="448" fill="none" stroke="#dce7e1" stroke-width="2"/>
+<rect x="36.0" y="193.0" width="110.4" height="64" rx="12" fill="rgba(28,138,92,.12)" stroke="#1c8a5c" stroke-width="2"/>
+<text x="91.2" y="221.0" text-anchor="middle" font-size="16" font-weight="600" fill="#14201b">Image /</text>
+<text x="91.2" y="240.2" text-anchor="middle" font-size="16" font-weight="600" fill="#14201b">series</text>
+<rect x="190.4" y="193.0" width="110.4" height="64" rx="12" fill="rgba(28,138,92,.12)" stroke="#1c8a5c" stroke-width="2"/>
+<text x="245.6" y="230.6" text-anchor="middle" font-size="16" font-weight="600" fill="#14201b">Encoder</text>
+<rect x="344.8" y="193.0" width="110.4" height="64" rx="12" fill="rgba(28,138,92,.12)" stroke="#1c8a5c" stroke-width="2"/>
+<text x="400.0" y="230.6" text-anchor="middle" font-size="16" font-weight="600" fill="#14201b">Latent</text>
+<rect x="499.2" y="193.0" width="110.4" height="64" rx="12" fill="rgba(28,138,92,.12)" stroke="#1c8a5c" stroke-width="2"/>
+<text x="554.4" y="230.6" text-anchor="middle" font-size="16" font-weight="600" fill="#14201b">Decoder</text>
+<rect x="653.6" y="193.0" width="110.4" height="64" rx="12" fill="rgba(47,111,237,.12)" stroke="#2f6fed" stroke-width="2"/>
+<text x="708.8" y="221.0" text-anchor="middle" font-size="16" font-weight="600" fill="#14201b">Anomaly</text>
+<text x="708.8" y="240.2" text-anchor="middle" font-size="16" font-weight="600" fill="#14201b">score</text>
+<line x1="150.4" y1="225.0" x2="186.4" y2="225.0" stroke="#56685f" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="304.8" y1="225.0" x2="340.8" y2="225.0" stroke="#56685f" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="459.2" y1="225.0" x2="495.2" y2="225.0" stroke="#56685f" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="613.6" y1="225.0" x2="649.6" y2="225.0" stroke="#56685f" stroke-width="2.5" marker-end="url(#a)"/>
+</svg>

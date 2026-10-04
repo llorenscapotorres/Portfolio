@@ -1,10 +1,16 @@
+import type { Status } from "./types";
+
 export type ExperienceBullet =
   | string
   | { text: string; subBlocks: { title: string; body: string }[] };
 
 export type ExperienceProject = {
   title?: string;
-  status?: string;
+  status?: Status;
+  summary?: string;
+  tags?: string[];
+  image?: string;
+  imageAlt?: string;
   bullets: ExperienceBullet[];
 };
 
@@ -23,6 +29,10 @@ export const experienceRoles: ExperienceRole[] = [
     projects: [
       {
         title: "Data Anonymization Engine",
+        summary: "GLiNER-based PII and secret detection served through a FastAPI anonymization API.",
+        tags: ["GLiNER", "FastAPI", "XGBoost", "Docker"],
+        image: "/diagrams/anonymization.svg",
+        imageAlt: "Diagram: text, PDF and CSV go through GLiNER extraction and an XGBoost filter to produce anonymized output.",
         status: "Completed",
         bullets: [
           "Conducted a systematic benchmark of 15+ HuggingFace models (BERT-based, RoBERTa, FLERT, GLiNER variants, and BiLSTM-CRF baselines) for named entity recognition of personal data (names, IDs, emails, phone numbers, addresses) on Spanish and English corpora.",
@@ -36,6 +46,10 @@ export const experienceRoles: ExperienceRole[] = [
       },
       {
         title: "Generative AI for Anomaly Explanation & Threshold Optimization",
+        summary: "Multi-agent LangGraph system on GCP that explains anomalies and recommends thresholds.",
+        tags: ["LangGraph", "MCP", "GCP", "Qdrant"],
+        image: "/diagrams/anomaly-genai.svg",
+        imageAlt: "Diagram: Cloud Scheduler triggers Pub/Sub, then Cloud Run agents that use an MCP server over PostgreSQL.",
         bullets: [
           "Architected and deployed a multi-agent generative AI system on GCP Cloud Run using Docker containers, triggered by Cloud Scheduler and orchestrated via Google Pub/Sub Push subscriptions.",
           "Built a custom MCP (Model Context Protocol) Server in Python that abstracts database queries to a GCP-hosted PostgreSQL instance, exposing structured tools for time-series retrieval, statistical summaries, and metadata lookup.",
@@ -60,6 +74,10 @@ export const experienceRoles: ExperienceRole[] = [
       },
       {
         title: "Enterprise Multi-Agent Chatbot",
+        summary: "Multi-agent RAG chatbot routing questions to databases and LDAP-protected documents.",
+        tags: ["LangGraph", "RAG", "pgvector", "Azure"],
+        image: "/diagrams/chatbot.svg",
+        imageAlt: "Diagram: user question to an orchestrator that routes to two database agents and a document RAG agent.",
         bullets: [
           "Co-developed a production multi-agent RAG chatbot capable of answering any question about the client company's operations, personnel, processes, and documentation.",
           "Designed a LangGraph orchestrator agent that classifies incoming queries and routes them to one or more of three specialized sub-agents — enabling both single-source and cross-source answers.",
@@ -71,6 +89,10 @@ export const experienceRoles: ExperienceRole[] = [
       },
       {
         title: "Federated Learning Platform",
+        summary: "Plug-and-play federated training of a PINN with LoRA updates over Flower.",
+        tags: ["Flower", "PINN", "LoRA", "Kubernetes"],
+        image: "/diagrams/federated.svg",
+        imageAlt: "Diagram: several Docker clients train locally and send LoRA updates to a central federation server and dashboard.",
         bullets: [
           "Designed and built a federated learning platform enabling non-expert users to contribute to collaborative model training with zero ML knowledge required.",
           "Users simply download and run a Docker image that automatically connects to the federation server, authenticates, and participates in training — no setup, no configuration, no ML expertise needed.",
@@ -82,6 +104,10 @@ export const experienceRoles: ExperienceRole[] = [
       },
       {
         title: "Recommendation Engine",
+        summary: "LambdaMART ranker for an extremely imbalanced matching problem on AWS.",
+        tags: ["XGBRanker", "AWS", "Feature store", "Ranking"],
+        image: "/diagrams/recsys.svg",
+        imageAlt: "Diagram: AWS sources feed a feature store and a LambdaMART ranker producing ranked results.",
         status: "In progress",
         bullets: [
           "Currently developing a highly challenging recommendation system for a real-world matching problem with extreme class imbalance — approximately 1 positive sample per 10,000 negatives per query ID, with very limited total data volume.",
@@ -100,6 +126,10 @@ export const experienceRoles: ExperienceRole[] = [
     title: "Data Scientist Intern",
     projects: [
       {
+        summary: "Healthcare analytics: dashboards, data quality analysis and an OMOP ETL pipeline.",
+        tags: ["Streamlit", "Spark", "OMOP", "SQL Server"],
+        image: "/diagrams/ntt-data.svg",
+        imageAlt: "Diagram: BDCAP and RAE-CMBD go through an ETL to an OMOP database and a dashboard.",
         bullets: [
           "Built an interactive dashboard to display medical insights about kidney health using Streamlit, pandas, and matplotlib.",
           "Performed an extensive exploratory data analysis on the characteristics of the Spanish population to derive features and insights related to healthcare center attendance by location, sociodemographic context, age, and other personal variables, leveraging pandas and NumPy.",
@@ -117,6 +147,10 @@ export const experienceRoles: ExperienceRole[] = [
     title: "Software Developer Intern",
     projects: [
       {
+        summary: "Java Spring Boot microservices, REST APIs, testing and CI/CD fixes.",
+        tags: ["Spring Boot", "JPA", "Mockito", "Jenkins"],
+        image: "/diagrams/ntt-dev.svg",
+        imageAlt: "Diagram: frontend calls REST API and service layer backed by JPA and a database.",
         bullets: [
           "Worked in a microservices environment, building several RESTful API implementations with JPA Hibernate to handle database queries, implement business logic following best practices, and deliver responses to the frontend using Java SpringBoot.",
           "Fixed multiple issues related to incorrect or missing frontend-to-backend requests, debugging with Postman and Java SpringBoot.",

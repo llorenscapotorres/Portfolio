@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" font-family="Inter, system-ui, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#56685f"/></marker></defs>
+<rect width="800" height="450" fill="#f5faf8"/>
+<rect x="1" y="1" width="798" height="448" fill="none" stroke="#dce7e1" stroke-width="2"/>
+<rect x="36.0" y="113.0" width="149.0" height="64" rx="12" fill="rgba(28,138,92,.12)" stroke="#1c8a5c" stroke-width="2"/>
+<text x="110.5" y="150.6" text-anchor="middle" font-size="16" font-weight="600" fill="#14201b">Client A</text>
+<rect x="36.0" y="193.0" width="149.0" height="64" rx="12" fill="rgba(28,138,92,.12)" stroke="#1c8a5c" stroke-width="2"/>
+<text x="110.5" y="230.6" text-anchor="middle" font-size="16" font-weight="600" fill="#14201b">Client B</text>
+<rect x="36.0" y="273.0" width="149.0" height="64" rx="12" fill="rgba(28,138,92,.12)" stroke="#1c8a5c" stroke-width="2"/>
+<text x="110.5" y="310.6" text-anchor="middle" font-size="16" font-weight="600" fill="#14201b">Client C</text>
+<rect x="229.0" y="193.0" width="149.0" height="64" rx="12" fill="rgba(28,138,92,.12)" stroke="#1c8a5c" stroke-width="2"/>
+<text x="303.5" y="230.6" text-anchor="middle" font-size="16" font-weight="600" fill="#14201b">LoRA updates</text>
+<rect x="422.0" y="193.0" width="149.0" height="64" rx="12" fill="rgba(28,138,92,.12)" stroke="#1c8a5c" stroke-width="2"/>
+<text x="496.5" y="230.6" text-anchor="middle" font-size="16" font-weight="600" fill="#14201b">Flower server</text>
+<rect x="615.0" y="193.0" width="149.0" height="64" rx="12" fill="rgba(47,111,237,.12)" stroke="#2f6fed" stroke-width="2"/>
+<text x="689.5" y="230.6" text-anchor="middle" font-size="16" font-weight="600" fill="#14201b">Dashboard</text>
+<line x1="189.0" y1="225.0" x2="225.0" y2="225.0" stroke="#56685f" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="382.0" y1="225.0" x2="418.0" y2="225.0" stroke="#56685f" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="575.0" y1="225.0" x2="611.0" y2="225.0" stroke="#56685f" stroke-width="2.5" marker-end="url(#a)"/>
+</svg>
