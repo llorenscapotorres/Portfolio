@@ -14,23 +14,6 @@ export type ProjectEntry = {
 
 export const projects: ProjectEntry[] = [
   {
-    title: "CAgents",
-    summary: "C runtime that schedules, persists and distributes agent workflow graphs for Python, Rust and Go clients.",
-    tags: ["C99", "Distributed systems", "epoll", "WAL"],
-    image: "/diagrams/cagents.svg",
-    imageAlt: "Diagram: Python, Rust and Go clients talk over a binary protocol to the CAgents C core, which provides scheduler, WAL and gossip cluster.",
-    meta: "2026",
-    status: "Ongoing",
-    bullets: [
-      "C99 runtime that orchestrates agent workflows as graphs: nodes, edges, conditional routing, cycles, and parallel fan-out/fan-in.",
-      "Python, Rust, and Go clients keep the agent logic (LLM calls, tools) and connect to the C core over Unix sockets or TCP using a length-prefixed, versioned binary protocol.",
-      "Thread-per-core scheduler with work stealing and an epoll event loop, plus per-run memory arenas and slab pools.",
-      "State checkpointing and crash recovery through a write-ahead log, with resume, replay, and pausable human-in-the-loop runs.",
-      "Distributed clustering with gossip-based membership. Currently in the pre-alpha / design phase.",
-    ],
-    repoUrl: "https://github.com/llorenscapotorres/CAgents",
-  },
-  {
     title: "KapOS",
     summary: "Custom operating system with a bare-metal runtime to run a small language model without a host OS.",
     tags: ["OS", "Bare-metal", "SmallLM", "C"],

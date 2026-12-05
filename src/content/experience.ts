@@ -73,7 +73,7 @@ export const experienceRoles: ExperienceRole[] = [
         ],
       },
       {
-        title: "Enterprise Multi-Agent Chatbot",
+        title: "Enterprise Chatbot",
         summary: "Multi-agent RAG chatbot routing questions to databases and LDAP-protected documents.",
         tags: ["LangGraph", "RAG", "pgvector", "Azure"],
         image: "/diagrams/chatbot.svg",
@@ -100,6 +100,22 @@ export const experienceRoles: ExperienceRole[] = [
           "Core model is a Physics-Informed Neural Network (PINN) that incorporates physical conservation laws into the loss function, enabling accurate predictions even with sparse training data — critical for industrial settings where labeled data is expensive.",
           "Novel contribution: arbitrary-length input embedding layer that maps variable-length feature vectors to a fixed-dimensional representation, allowing heterogeneous clients with different sensor configurations to participate in the same federation round.",
           "Backend (FastAPI + Flower server) and frontend (monitoring dashboard with real-time federation round visualization) deployed on a private Kubernetes cluster with automated scaling.",
+          "Implemented the A2A (Agent2Agent) protocol with a governance and traceability layer over agent communications.",
+        ],
+      },
+      {
+        title: "Multi-Agent Communication",
+        summary: "A2A-based multi-agent communication with agent harnesses, benchmarks and persistent memory.",
+        tags: ["A2A", "Agent harness", "Mem0", "Agent memory", "Benchmarking"],
+        image: "/diagrams/a2a.svg",
+        imageAlt: "Diagram: agents under different harnesses communicate over an A2A protocol with governance and traceability, backed by SQL, Mem0 and vector memory.",
+        status: "In progress",
+        bullets: [
+          "Built a multi-agent communication system based on the A2A (Agent2Agent) protocol.",
+          "Defined agent harnesses and implemented benchmarks to evaluate agents under different harness configurations, including memory evaluation.",
+          "Applied different memory techniques within the harness, such as SQL over event logs, Mem0, and Top-K retrieval over a vector store.",
+          "Designed a memory architecture covering short-term, long-term, factual, and permanently persisted memory.",
+          "Implemented a \"Dreamer\" agent for memory consolidation.",
         ],
       },
       {

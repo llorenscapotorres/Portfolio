@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" font-family="Inter, system-ui, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#56685f"/></marker></defs>
+<rect width="800" height="450" fill="#f5faf8"/>
+<rect x="1" y="1" width="798" height="448" fill="none" stroke="#dce7e1" stroke-width="2"/>
+<rect x="36.0" y="55.0" width="200.0" height="64" rx="12" fill="rgba(28,138,92,.12)" stroke="#1c8a5c" stroke-width="2"/>
+<text x="136.0" y="92.6" text-anchor="middle" font-size="16" font-weight="600" fill="#14201b">Agent A</text>
+<rect x="300.0" y="55.0" width="200.0" height="64" rx="12" fill="rgba(28,138,92,.12)" stroke="#1c8a5c" stroke-width="2"/>
+<text x="400.0" y="92.6" text-anchor="middle" font-size="16" font-weight="600" fill="#14201b">Agent B</text>
+<rect x="564.0" y="55.0" width="200.0" height="64" rx="12" fill="rgba(47,111,237,.12)" stroke="#2f6fed" stroke-width="2"/>
+<text x="664.0" y="92.6" text-anchor="middle" font-size="16" font-weight="600" fill="#14201b">Dreamer</text>
+<rect x="36.0" y="193.0" width="728.0" height="64" rx="12" fill="rgba(28,138,92,.12)" stroke="#1c8a5c" stroke-width="2"/>
+<text x="400.0" y="230.6" text-anchor="middle" font-size="16" font-weight="600" fill="#14201b">A2A protocol · governance &amp; traceability</text>
+<rect x="36.0" y="300.0" width="170.0" height="64" rx="12" fill="rgba(28,138,92,.12)" stroke="#1c8a5c" stroke-width="2"/>
+<text x="121.0" y="337.6" text-anchor="middle" font-size="14" font-weight="600" fill="#14201b">SQL event logs</text>
+<rect x="222.0" y="300.0" width="170.0" height="64" rx="12" fill="rgba(28,138,92,.12)" stroke="#1c8a5c" stroke-width="2"/>
+<text x="307.0" y="337.6" text-anchor="middle" font-size="14" font-weight="600" fill="#14201b">Mem0</text>
+<rect x="408.0" y="300.0" width="170.0" height="64" rx="12" fill="rgba(28,138,92,.12)" stroke="#1c8a5c" stroke-width="2"/>
+<text x="493.0" y="337.6" text-anchor="middle" font-size="14" font-weight="600" fill="#14201b">Vector store (Top-K)</text>
+<rect x="594.0" y="300.0" width="170.0" height="64" rx="12" fill="rgba(28,138,92,.12)" stroke="#1c8a5c" stroke-width="2"/>
+<text x="679.0" y="337.6" text-anchor="middle" font-size="14" font-weight="600" fill="#14201b">Persistent memory</text>
+<line x1="136.0" y1="119.0" x2="136.0" y2="189.0" stroke="#56685f" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="400.0" y1="119.0" x2="400.0" y2="189.0" stroke="#56685f" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="664.0" y1="119.0" x2="664.0" y2="189.0" stroke="#56685f" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="121.0" y1="257.0" x2="121.0" y2="296.0" stroke="#56685f" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="307.0" y1="257.0" x2="307.0" y2="296.0" stroke="#56685f" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="493.0" y1="257.0" x2="493.0" y2="296.0" stroke="#56685f" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="679.0" y1="257.0" x2="679.0" y2="296.0" stroke="#56685f" stroke-width="2.5" marker-end="url(#a)"/>
+</svg>

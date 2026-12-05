@@ -28,6 +28,15 @@ export const skillGroups: { title: string; chips: string[] }[] = [
     ],
   },
   {
+    title: "AI Agents",
+    chips: [
+      "Agent & harness engineering",
+      "A2A (Agent2Agent) protocol",
+      "Agent memory (Mem0)",
+      "Agent benchmarking",
+    ],
+  },
+  {
     title: "Data & Vectors",
     chips: ["Spark", "Pandas", "NumPy", "Qdrant", "pgvector", "SQL"],
   },
