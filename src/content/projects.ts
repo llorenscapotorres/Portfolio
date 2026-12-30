@@ -6,7 +6,7 @@ export const projects: Entry[] = [
     summary: "Benchmark of classical, ML and deep learning forecasters on gold, electricity and retail data.",
     tags: ["Time series", "PyTorch", "Transformers", "GNN"],
     bullets: [
-      "Compared multiple time series forecasting techniques across diverse datasets (gold price, household electricity consumption, and retail sales), including Naive, ARIMA, SARIMAX, LightGBM, LSTM, TCN, N-BEATS, Prophet, PatchTST, GCN, GAT, FEAT, and GPT4TS (subject to change).",
+      "Compared multiple time series forecasting techniques across diverse datasets (gold price, household electricity consumption, and retail sales), including Naive, ARIMA, SARIMAX, LightGBM, LSTM, TCN, N-BEATS, Prophet, PatchTST, GCN, GAT, FEAT, and GPT4TS.",
       "Combined widely used models (e.g., SARIMAX, LightGBM) with recent state-of-the-art methods from research papers, tested on datasets with different characteristics such as noisy signals (gold prices) and highly seasonal patterns (electricity consumption).",
       "Focused on programming, state-of-the-art deep learning (CNN, GNN, RNN, Transformers, and foundational models), while evaluating key trade-offs: predictive performance (metrics), model interpretability, implementation complexity, and computational efficiency.",
     ],
