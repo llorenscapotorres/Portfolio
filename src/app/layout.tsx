@@ -1,29 +1,24 @@
 import type { Metadata } from "next";
-import { Inter, Space_Grotesk, JetBrains_Mono } from "next/font/google";
+import { Schibsted_Grotesk, STIX_Two_Text } from "next/font/google";
+import { site } from "@/content/site";
 import "./globals.css";
 
-const inter = Inter({
-  variable: "--font-inter",
+const schibsted = Schibsted_Grotesk({
+  variable: "--font-schibsted",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
 });
 
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-space-grotesk",
+// The typeface of maths journals. Reserved for one word: "Why?".
+const stix = STIX_Two_Text({
+  variable: "--font-stix",
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-jetbrains-mono",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
+  style: "italic",
 });
 
 export const metadata: Metadata = {
-  title: "Llorenç Capó Torres — Mathematician & AI Researcher",
+  title: `${site.name}, ${site.role}`,
   description:
-    "Portfolio of Llorenç Capó Torres — Mathematician, AI Researcher and ML Engineer.",
+    "AI engineer and mathematician. Agents, orchestration, harnesses, skills, evaluations and CI/CD, and low-level work in C and assembly.",
   robots: {
     index: false,
     follow: false,
@@ -36,13 +31,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col bg-bg font-sans text-text">
-        {children}
-      </body>
+    <html lang="en" className={`${schibsted.variable} ${stix.variable} antialiased`}>
+      <body className="bg-paper font-sans leading-relaxed text-ink">{children}</body>
     </html>
   );
 }

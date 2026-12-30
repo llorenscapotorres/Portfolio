@@ -16,6 +16,15 @@ export const aboutIntro = [
       word for it.`,
 ];
 
+export const doubt = {
+  title: "I check before I trust",
+  points: [
+    "Before choosing a model for the anonymization engine, I benchmarked more than 15.",
+    "The threshold pipeline ends in a critic agent that validates every recommendation against past failures.",
+    "The secret detector has a second classifier whose only job is to throw out the false positives of the first.",
+  ],
+};
+
 export const motivation = {
   title: "Why Switzerland",
   paragraphs: [
@@ -32,8 +41,7 @@ export const motivation = {
       country I can commit to for the long term, and Switzerland's combination of engineering rigor,
       quality of life, and multilingual environment is exactly the kind of place I want to plant roots in.`,
   ],
-  // Rendered separately in About.tsx since it contains inline links to
-  // #experience/#projects — kept out of the plain-string array above.
+  // Split into parts because it contains inline links to #experience/#projects.
   recruiterNote: {
     before:
       "If you're reading this as a recruiter or hiring manager: I bring solid, hands-on AI/ML engineering experience across the stack (see ",

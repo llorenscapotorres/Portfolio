@@ -1,10 +1,6 @@
-export type EducationEntry = {
-  title: string;
-  meta: string;
-  bullets: string[];
-};
+import type { Entry } from "./types";
 
-export const education: EducationEntry[] = [
+export const education: Entry[] = [
   {
     title: "BSc in Mathematics",
     meta: "Universitat de les Illes Balears (UIB) · Completed",

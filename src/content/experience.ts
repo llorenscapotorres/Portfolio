@@ -1,55 +1,23 @@
-import type { Status } from "./types";
+import type { Entry } from "./types";
 
-export type ExperienceBullet =
-  | string
-  | { text: string; subBlocks: { title: string; body: string }[] };
-
-export type ExperienceProject = {
-  title?: string;
-  status?: Status;
-  summary?: string;
-  tags?: string[];
-  image?: string;
-  imageAlt?: string;
-  bullets: ExperienceBullet[];
-};
-
-export type ExperienceRole = {
+export type Role = {
   company: string;
   dateRange: string;
   title: string;
-  projects: ExperienceProject[];
+  entries: Entry[];
 };
 
-export const experienceRoles: ExperienceRole[] = [
+export const experience: Role[] = [
   {
     company: "IKERLAN",
     dateRange: "Jan 2026 – Present",
     title: "AI Researcher & ML Engineer",
-    projects: [
-      {
-        title: "Data Anonymization Engine",
-        summary: "GLiNER-based PII and secret detection served through a FastAPI anonymization API.",
-        tags: ["GLiNER", "FastAPI", "XGBoost", "Docker"],
-        image: "/diagrams/anonymization.svg",
-        imageAlt: "Diagram: text, PDF and CSV go through GLiNER extraction and an XGBoost filter to produce anonymized output.",
-        status: "Completed",
-        bullets: [
-          "Conducted a systematic benchmark of 15+ HuggingFace models (BERT-based, RoBERTa, FLERT, GLiNER variants, and BiLSTM-CRF baselines) for named entity recognition of personal data (names, IDs, emails, phone numbers, addresses) on Spanish and English corpora.",
-          "Selected NVIDIA's GLiNER as the best trade-off between accuracy and inference speed, achieving an F1 of 0.89 on the held-out test set.",
-          "Built a production-grade FastAPI service exposing a unified anonymization API for plain text, PDF documents (via PyMuPDF), and CSV files with configurable entity masking strategies (redaction, pseudonymization, generalization).",
-          "Extended the model's capabilities beyond personal data: fine-tuned GLiNER on a custom synthetic dataset of 5,000 annotated code snippets to detect secrets, API keys, tokens, passwords, and certificates in source code repositories.",
-          "Designed a two-stage classification pipeline: Stage 1 applies the fine-tuned GLiNER for candidate extraction (recall of 0.97); Stage 2 feeds all candidates into an XGBClassifier with 12 hand-crafted features (entropy, character distributions, keyword proximity, context window embeddings) to filter false positives — achieving a final precision of 0.91 and recall of 0.95.",
-          "Benchmarked the complete pipeline on 200 real GitHub repositories, correctly identifying 94.7% of all embedded secrets with fewer than 3 false positives per 1,000 lines of code.",
-          "Containerized the service with Docker and deployed with automated CI/CD via GitHub Actions.",
-        ],
-      },
+    entries: [
       {
         title: "Generative AI for Anomaly Explanation & Threshold Optimization",
         summary: "Multi-agent LangGraph system on GCP that explains anomalies and recommends thresholds.",
+        result: "Diagnosis time cut from 45 minutes to under 2",
         tags: ["LangGraph", "MCP", "GCP", "Qdrant"],
-        image: "/diagrams/anomaly-genai.svg",
-        imageAlt: "Diagram: Cloud Scheduler triggers Pub/Sub, then Cloud Run agents that use an MCP server over PostgreSQL.",
         bullets: [
           "Architected and deployed a multi-agent generative AI system on GCP Cloud Run using Docker containers, triggered by Cloud Scheduler and orchestrated via Google Pub/Sub Push subscriptions.",
           "Built a custom MCP (Model Context Protocol) Server in Python that abstracts database queries to a GCP-hosted PostgreSQL instance, exposing structured tools for time-series retrieval, statistical summaries, and metadata lookup.",
@@ -75,9 +43,8 @@ export const experienceRoles: ExperienceRole[] = [
       {
         title: "Enterprise Chatbot",
         summary: "Multi-agent RAG chatbot routing questions to databases and LDAP-protected documents.",
+        result: "91% accuracy on 200 questions validated by domain experts",
         tags: ["LangGraph", "RAG", "pgvector", "Azure"],
-        image: "/diagrams/chatbot.svg",
-        imageAlt: "Diagram: user question to an orchestrator that routes to two database agents and a document RAG agent.",
         bullets: [
           "Co-developed a production multi-agent RAG chatbot capable of answering any question about the client company's operations, personnel, processes, and documentation.",
           "Designed a LangGraph orchestrator agent that classifies incoming queries and routes them to one or more of three specialized sub-agents — enabling both single-source and cross-source answers.",
@@ -88,11 +55,38 @@ export const experienceRoles: ExperienceRole[] = [
         ],
       },
       {
+        title: "Multi-Agent Communication",
+        summary: "A2A-based multi-agent communication with agent harnesses, benchmarks and persistent memory.",
+        tags: ["A2A", "Agent harness", "Mem0", "Agent memory", "Benchmarking"],
+        status: "In progress",
+        bullets: [
+          "Built a multi-agent communication system based on the A2A (Agent2Agent) protocol.",
+          "Defined agent harnesses and implemented benchmarks to evaluate agents under different harness configurations, including memory evaluation.",
+          "Applied different memory techniques within the harness, such as SQL over event logs, Mem0, and Top-K retrieval over a vector store.",
+          "Designed a memory architecture covering short-term, long-term, factual, and permanently persisted memory.",
+          "Implemented a \"Dreamer\" agent for memory consolidation.",
+        ],
+      },
+      {
+        title: "Data Anonymization Engine",
+        summary: "GLiNER-based PII and secret detection served through a FastAPI anonymization API.",
+        result: "Finds 94.7% of the secrets embedded in 200 real repositories",
+        tags: ["GLiNER", "FastAPI", "XGBoost", "Docker"],
+        status: "Completed",
+        bullets: [
+          "Conducted a systematic benchmark of 15+ HuggingFace models (BERT-based, RoBERTa, FLERT, GLiNER variants, and BiLSTM-CRF baselines) for named entity recognition of personal data (names, IDs, emails, phone numbers, addresses) on Spanish and English corpora.",
+          "Selected NVIDIA's GLiNER as the best trade-off between accuracy and inference speed, achieving an F1 of 0.89 on the held-out test set.",
+          "Built a production-grade FastAPI service exposing a unified anonymization API for plain text, PDF documents (via PyMuPDF), and CSV files with configurable entity masking strategies (redaction, pseudonymization, generalization).",
+          "Extended the model's capabilities beyond personal data: fine-tuned GLiNER on a custom synthetic dataset of 5,000 annotated code snippets to detect secrets, API keys, tokens, passwords, and certificates in source code repositories.",
+          "Designed a two-stage classification pipeline: Stage 1 applies the fine-tuned GLiNER for candidate extraction (recall of 0.97); Stage 2 feeds all candidates into an XGBClassifier with 12 hand-crafted features (entropy, character distributions, keyword proximity, context window embeddings) to filter false positives — achieving a final precision of 0.91 and recall of 0.95.",
+          "Benchmarked the complete pipeline on 200 real GitHub repositories, correctly identifying 94.7% of all embedded secrets with fewer than 3 false positives per 1,000 lines of code.",
+          "Containerized the service with Docker and deployed with automated CI/CD via GitHub Actions.",
+        ],
+      },
+      {
         title: "Federated Learning Platform",
         summary: "Plug-and-play federated training of a PINN with LoRA updates over Flower.",
         tags: ["Flower", "PINN", "LoRA", "Kubernetes"],
-        image: "/diagrams/federated.svg",
-        imageAlt: "Diagram: several Docker clients train locally and send LoRA updates to a central federation server and dashboard.",
         bullets: [
           "Designed and built a federated learning platform enabling non-expert users to contribute to collaborative model training with zero ML knowledge required.",
           "Users simply download and run a Docker image that automatically connects to the federation server, authenticates, and participates in training — no setup, no configuration, no ML expertise needed.",
@@ -104,26 +98,10 @@ export const experienceRoles: ExperienceRole[] = [
         ],
       },
       {
-        title: "Multi-Agent Communication",
-        summary: "A2A-based multi-agent communication with agent harnesses, benchmarks and persistent memory.",
-        tags: ["A2A", "Agent harness", "Mem0", "Agent memory", "Benchmarking"],
-        image: "/diagrams/a2a.svg",
-        imageAlt: "Diagram: agents under different harnesses communicate over an A2A protocol with governance and traceability, backed by SQL, Mem0 and vector memory.",
-        status: "In progress",
-        bullets: [
-          "Built a multi-agent communication system based on the A2A (Agent2Agent) protocol.",
-          "Defined agent harnesses and implemented benchmarks to evaluate agents under different harness configurations, including memory evaluation.",
-          "Applied different memory techniques within the harness, such as SQL over event logs, Mem0, and Top-K retrieval over a vector store.",
-          "Designed a memory architecture covering short-term, long-term, factual, and permanently persisted memory.",
-          "Implemented a \"Dreamer\" agent for memory consolidation.",
-        ],
-      },
-      {
         title: "Recommendation Engine",
         summary: "LambdaMART ranker for an extremely imbalanced matching problem on AWS.",
+        result: "Over 300% better NDCG@5 than the previous heuristic",
         tags: ["XGBRanker", "AWS", "Feature store", "Ranking"],
-        image: "/diagrams/recsys.svg",
-        imageAlt: "Diagram: AWS sources feed a feature store and a LambdaMART ranker producing ranked results.",
         status: "In progress",
         bullets: [
           "Currently developing a highly challenging recommendation system for a real-world matching problem with extreme class imbalance — approximately 1 positive sample per 10,000 negatives per query ID, with very limited total data volume.",
@@ -140,12 +118,11 @@ export const experienceRoles: ExperienceRole[] = [
     company: "NTT DATA",
     dateRange: "Mar 2025 – Aug 2025",
     title: "Data Scientist Intern",
-    projects: [
+    entries: [
       {
+        title: "Healthcare analytics and OMOP pipeline",
         summary: "Healthcare analytics: dashboards, data quality analysis and an OMOP ETL pipeline.",
         tags: ["Streamlit", "Spark", "OMOP", "SQL Server"],
-        image: "/diagrams/ntt-data.svg",
-        imageAlt: "Diagram: BDCAP and RAE-CMBD go through an ETL to an OMOP database and a dashboard.",
         bullets: [
           "Built an interactive dashboard to display medical insights about kidney health using Streamlit, pandas, and matplotlib.",
           "Performed an extensive exploratory data analysis on the characteristics of the Spanish population to derive features and insights related to healthcare center attendance by location, sociodemographic context, age, and other personal variables, leveraging pandas and NumPy.",
@@ -161,12 +138,11 @@ export const experienceRoles: ExperienceRole[] = [
     company: "NTT DATA",
     dateRange: "Feb 2024 – Aug 2024",
     title: "Software Developer Intern",
-    projects: [
+    entries: [
       {
+        title: "Java microservices",
         summary: "Java Spring Boot microservices, REST APIs, testing and CI/CD fixes.",
         tags: ["Spring Boot", "JPA", "Mockito", "Jenkins"],
-        image: "/diagrams/ntt-dev.svg",
-        imageAlt: "Diagram: frontend calls REST API and service layer backed by JPA and a database.",
         bullets: [
           "Worked in a microservices environment, building several RESTful API implementations with JPA Hibernate to handle database queries, implement business logic following best practices, and deliver responses to the frontend using Java SpringBoot.",
           "Fixed multiple issues related to incorrect or missing frontend-to-backend requests, debugging with Postman and Java SpringBoot.",

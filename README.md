@@ -1,6 +1,23 @@
 # Portfolio — Llorenç Capó Torres
 
-Single-page portfolio built with Next.js (App Router), Tailwind CSS, and Framer Motion.
+Single-page portfolio built with Next.js (App Router) and Tailwind CSS.
+
+## Adding content
+
+All the text lives in `src/content/`. To add something, append an object to the
+matching file; no component needs to change.
+
+| To add | Edit |
+| --- | --- |
+| A job or a project at work | `experience.ts` |
+| A personal project | `projects.ts` |
+| A C, assembly or HDL repo | `lowlevel.ts` |
+| An AI engineering capability | `capabilities.ts` |
+| A layer of the "Why?" ladder | `hero.ts` |
+| Skills, courses, languages | `skills.ts` |
+
+`src/lib/alu.ts` is a gate-level port of the 8-bit ALU in
+[KapOS](https://github.com/llorenscapotorres/KapOS).
 
 ## Development
 

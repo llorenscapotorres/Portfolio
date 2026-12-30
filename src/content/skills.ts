@@ -1,23 +1,19 @@
-export const skillGroups: { title: string; chips: string[] }[] = [
+export const skillGroups: { title: string; items: string[] }[] = [
   {
-    title: "Programming Languages",
-    chips: ["Python", "Java", "R"],
-  },
-  {
-    title: "ML/DL Frameworks",
-    chips: [
-      "TensorFlow",
-      "PyTorch",
-      "Scikit-learn",
-      "LightGBM",
-      "XGBoost",
-      "HuggingFace",
-      "Flower",
+    title: "AI Agents",
+    items: [
+      "Agent & harness engineering",
+      "Multi-agent orchestration",
+      "Agent skills",
+      "A2A (Agent2Agent) protocol",
+      "Agent memory (Mem0)",
+      "Agent benchmarking",
+      "Evaluations",
     ],
   },
   {
     title: "Generative AI & LLMs",
-    chips: [
+    items: [
       "LangGraph",
       "LangChain",
       "MCP (Model Context Protocol)",
@@ -28,33 +24,44 @@ export const skillGroups: { title: string; chips: string[] }[] = [
     ],
   },
   {
-    title: "AI Agents",
-    chips: [
-      "Agent & harness engineering",
-      "A2A (Agent2Agent) protocol",
-      "Agent memory (Mem0)",
-      "Agent benchmarking",
+    title: "ML/DL Frameworks",
+    items: [
+      "TensorFlow",
+      "PyTorch",
+      "Scikit-learn",
+      "LightGBM",
+      "XGBoost",
+      "HuggingFace",
+      "Flower",
     ],
   },
   {
     title: "Data & Vectors",
-    chips: ["Spark", "Pandas", "NumPy", "Qdrant", "pgvector", "SQL"],
+    items: ["Spark", "Pandas", "NumPy", "Qdrant", "pgvector", "SQL"],
   },
   {
-    title: "Infrastructure",
-    chips: ["Docker", "Kubernetes", "FastAPI", "LDAP"],
+    title: "Infrastructure and CI/CD",
+    items: ["Docker", "Kubernetes", "GitHub Actions", "Jenkins", "FastAPI", "LDAP"],
   },
   {
     title: "Cloud",
-    chips: [
+    items: [
       "GCP (Cloud Run, Vertex AI, Pub/Sub, Cloud Scheduler)",
       "AWS (SageMaker, Bedrock, S3, RDS, Glue, Kinesis)",
       "Azure (Container Apps, OpenAI)",
     ],
   },
   {
+    title: "Programming Languages",
+    items: ["Python", "Java", "R"],
+  },
+  {
+    title: "Low level (learning)",
+    items: ["C", "x86 assembly (NASM, FASM)", "HDL", "AVR"],
+  },
+  {
     title: "Tools",
-    chips: [
+    items: [
       "Git",
       "Jira",
       "Confluence",
